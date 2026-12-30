@@ -1,0 +1,24 @@
+
+
+{
+  "schemaVersion": 1,
+  "id": "colorfullighting",
+  "version": "${version}",
+  "name": "Colorful Lighting",
+  "description": "High quality colored lighting for Minecraft.",
+  "authors": [
+    "ColorfulLighting Team"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.chatgpt.colorfullighting.ColorfulLighting"
+    ]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
