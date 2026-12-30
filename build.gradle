@@ -1,22 +1,21 @@
 
-
 plugins {
     id 'net.fabricmc.fabric-loom' version '1.18.2'
 }
 
-version = '1.0.0'
-group = 'dev.chatgpt.colorfullighting'
+version = project.mod_version
+group = project.maven_group
 
 base {
-    archivesName = 'ColorfulLighting'
+    archivesName = project.archives_base_name
 }
 
 dependencies {
-    minecraft 'com.mojang:minecraft:26.2'
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
 
-    modImplementation 'net.fabricmc:fabric-loader:0.19.3'
+    implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
-    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.161.2+26.2'
+    implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 }
 
 java {
@@ -28,3 +27,4 @@ java {
 tasks.withType(JavaCompile).configureEach {
     options.release = 25
 }
+
